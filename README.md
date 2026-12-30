@@ -43,6 +43,8 @@ Executive and operational dashboards for IoT, manufacturing, energy, quality, pr
 - [Finance intelligence pipeline](https://github.com/samdrzpolsk26/finance-intelligence-pipeline) — PDF parsing, MySQL data warehouse, XGBoost and Prophet forecasting.
 - [Sales forecasting analytics](https://github.com/samdrzpolsk26/sales-forecasting-analytics) — commercial forecasting and revenue analysis.
 
+- [Power BI operations dashboard showcase](https://github.com/samdrzpolsk26/power-bi-operations-dashboard-showcase) — star-schema KPI model, DAX measures (OEE, scrap %, downtime, energy per unit) on synthetic manufacturing data.
+
 ## Stack
 
 Python · SQL · PostgreSQL · MySQL · Power BI · DAX · pandas · scikit-learn · XGBoost · Streamlit · Plotly · REST APIs · n8n · Git · Linux
